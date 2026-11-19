@@ -4,7 +4,7 @@
     "file": "pic32/PIC32_App_v2.9.2.hex"
   },
   "pic18": {
-    "version": "2.9.0",
-    "file": "pic18/PIC18_App_v2.9.0.img"
+    "version": "2.10.0",
+    "file": "pic18/PIC18_App_v2.10.0.img"
   }
 }
